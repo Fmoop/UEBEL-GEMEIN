@@ -41,3 +41,4 @@ Free closed-source freeware developed by **FMooP**. See LICENSE and THIRD-PARTY-
 The private DSP source is not published. This is an independent third-party plugin, not endorsed by a hardware manufacturer.
 Please report bugs here or through the Open MPC community.
 
+For bug reports, feature requests and troubleshooting, see [FMooP support guidelines](SUPPORT.md) and [GitHub Issues](https://github.com/Fmoop/UEBEL-GEMEIN/issues).
