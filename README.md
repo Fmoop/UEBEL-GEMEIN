@@ -22,9 +22,10 @@ The first public release is **1.0.1042**. The OSC page image is an SDK-rendered 
 | --- | --- |
 | Akai Force, firmware 3.11.0 | Developer-reported hardware test passed |
 | MPC One (Gen2), firmware 3.11.0 | Developer-reported hardware test passed |
+| MPC3 Desktop | Developer-reported test passed; OS and architecture not specified |
 | Other MPC Gen1/Gen2 devices | ARM32/ARM64 compiled; individual devices not tested |
-| MPC Desktop Windows x64 / ARM64 | Cross-compiled, unsigned; execution not verified |
-| MPC Desktop macOS Apple Silicon / Intel | Cross-compiled, not notarized; execution not verified |
+| MPC Desktop Windows x64 / ARM64 | Cross-compiled, unsigned; no separate OS/architecture claim is implied by the MPC3 Desktop test above |
+| MPC Desktop macOS Apple Silicon / Intel | Cross-compiled, not notarized; no separate OS/architecture claim is implied by the MPC3 Desktop test above |
 
 Standalone requires OS 3.10.1+ and External Plugin Support; desktop requires MPC Desktop 3.10.2+.
 The standalone SDK asset is intended for Open MPC catalog conversion. Desktop builds are a separate optional archive, not catalog-installed desktop packages. macOS may reject the downloaded build due to missing Developer ID/notarization; Windows policies may reject the unsigned DLL. See INSTALL.txt.
