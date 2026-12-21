@@ -16,7 +16,10 @@ A compact virtual-analog mono/duo instrument for MPC and Force, built around a t
 ## Downloads
 
 Use the [Releases](https://github.com/Fmoop/UEBEL-GEMEIN/releases) page.
-The first public release is **1.0.1042**. The OSC page image is an SDK-rendered preview, not a hardware photograph.
+
+- [Standalone SDK package](https://github.com/Fmoop/UEBEL-GEMEIN/releases/download/v1.0.1042/UEBEL-GEMEIN-1.0.1042-mpc-sdk.zip)
+- [Optional desktop package](https://github.com/Fmoop/UEBEL-GEMEIN/releases/download/v1.0.1042/UEBEL-GEMEIN-1.0.1042-desktop-all.zip)
+The first public release is **1.0.1042**. [Open MPC catalog submission #1906](https://github.com/open-mpc/mpc-vst-plugins/pull/1906) is pending as of 21 December 2026. The OSC page image is an SDK-rendered preview, not a hardware photograph.
 
 | Platform | Status |
 | --- | --- |
