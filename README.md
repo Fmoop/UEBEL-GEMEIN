@@ -1,6 +1,6 @@
 # ÜBEL&GEMEIN by FMooP
 
-A compact virtual-analog mono/duo instrument for MPC and Force, built around a tactile six-page interface and a curated bank of 33 sounds.
+The first instrument in FMooP’s Microverse – Synth series. A compact virtual-analog mono/duo instrument for MPC and Force, built around a tactile six-page interface and a curated bank of 33 sounds.
 
 ![OSC page (SDK-rendered preview)](screenshot.png)
 
