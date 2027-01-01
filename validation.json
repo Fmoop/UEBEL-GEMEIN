@@ -1,0 +1,35 @@
+{
+  "id": "uebel-gemein",
+  "name": "ÜBEL&GEMEIN",
+  "manufacturer": "FMooP",
+  "version": "1.0.1047",
+  "uid": "UbGm",
+  "vst_build": 1042,
+  "binary_source": "https://github.com/Fmoop/UEBEL-GEMEIN/releases/tag/v1.0.1046",
+  "plugin_recompiled": false,
+  "sdk": "1.2",
+  "automated": {
+    "date": "2027-01-02",
+    "time_zone": "Europe/Berlin",
+    "host": "SDK host_sim under QEMU user-mode Linux",
+    "architectures": ["armv7", "aarch64"],
+    "sample_rates_hz": [44100, 48000, 96000],
+    "checks_passed_per_architecture_per_rate": 19,
+    "warnings": 0,
+    "failures": 0,
+    "programs_reported": 33,
+    "parameters_reported": 46,
+    "sdk_strict": "pass",
+    "rendered_views_checked": 12,
+    "screw_regions_clear": 48,
+    "dial_frames_checked": 244,
+    "catalog_conversion_and_portability": "pass",
+    "installer_smoke_unmodified_harness": "failed_path_match",
+    "installer_smoke_xml_aware_harness": "pass",
+    "scope": "Offline install, upgrade and uninstall on both architectures. Only the harness path comparison changed to decode XML &amp; as &. Installers unchanged."
+  },
+  "hardware": [
+    {"device":"Akai Force","arch":"armv7","target_firmware":"3.11.0","tested_firmware":null,"date":null,"status":"pending"},
+    {"device":"MPC One Gen 2","arch":"aarch64","target_firmware":"3.11.0","tested_firmware":null,"date":null,"status":"pending"}
+  ]
+}

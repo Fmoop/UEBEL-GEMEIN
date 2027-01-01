@@ -13,24 +13,28 @@ The first instrument in FMooP’s Microverse – Synth series. A compact virtual
 - 33 factory programs with category prefixes: IN, BS, LD, PL, PD, AR, FX, DR.
 - Native VST2 program selection. No external preset files, samples or ROMs required.
 
-## Current release: 1.0.1046
+## Release 1.0.1047
 
-Standalone GUI update: flush graphite encoders without black mounting rings, uninterrupted panel lines, improved display padding and label spacing. The ARM DSP binaries and Q-Link assignments are unchanged.
+The six module buttons now sit on a shared strip below the controls, clear of the chassis screws. The graphite knobs use light pointers and red value arcs. The preview shows the OSC page rendered with SDK 1.2, not a photograph of a device.
 
-- [Standalone SDK package](https://github.com/Fmoop/UEBEL-GEMEIN/releases/download/v1.0.1046/UEBEL-GEMEIN-1.0.1046-mpc-sdk.zip)
-- [Manual installation package](https://github.com/Fmoop/UEBEL-GEMEIN/releases/download/v1.0.1046/UEBEL-GEMEIN-1.0.1046-Force-MPC-Standalone.zip)
-- [Installation and update guide](INSTALL.md)
-- [Open MPC Plugin Catalog](https://open-mpc.github.io/)
+This is an interface update. Both ARM libraries and the Q-Link map are byte-identical to [1.0.1046](https://github.com/Fmoop/UEBEL-GEMEIN/releases/tag/v1.0.1046). The internal VST build remains 1042, UID `UbGm`. All 33 programs are built in.
 
-The current release contains ARM32 and ARM64 standalone libraries only; no Windows or macOS build. Earlier releases remain available in the release history.
+## Downloads and installation
 
-| Platform | Validation |
-|---|---|
-| Akai Force (ARM32) | 1.0.1044 hardware test reported passed; 1.0.1046 offline package checks passed |
-| MPC One Gen 2 (ARM64) | 1.0.1044 hardware test reported passed; 1.0.1046 offline package checks passed |
-| Other standalone devices | Not individually hardware-tested |
+- [Manual installation for Force and MPC](https://github.com/Fmoop/UEBEL-GEMEIN/releases/download/v1.0.1047/UEBEL-GEMEIN-1.0.1047-Force-MPC-Standalone.zip)
+- [SDK package for the Open MPC catalog](https://github.com/Fmoop/UEBEL-GEMEIN/releases/download/v1.0.1047/UEBEL-GEMEIN-1.0.1047-mpc-sdk.zip)
+- [Installation and rollback](INSTALL.md) · [SHA-256 checksums](SHA256SUMS.txt) · [Open MPC catalog](https://open-mpc.github.io/)
 
-1.0.1046 has been authorized for release by the developer; a separate hardware-test result for this revision has not been recorded. The image is a rendered preview, not a hardware photograph.
+The catalog updates separately from GitHub. Check the version in Plugin Manager before installing. Only standalone ARM32 and ARM64 libraries are included. Verify downloads against the checksums; these archives are not digitally signed.
+
+## Validation
+
+| Device | Architecture | Target firmware | 1.0.1047 hardware test |
+|---|---|---|---|
+| Akai Force | ARM32 | 3.11.0 | Pending |
+| MPC One Gen 2 | ARM64 | 3.11.0 | Pending |
+
+The SDK host simulator ran both libraries under QEMU at 44.1, 48 and 96 kHz. Strict SDK validation and the catalog package checks passed. The local installer test needed an XML-aware path comparison for the ampersand in the name. No installer code was changed. See [validation details](validation.json) and [earlier device reports](tested.json).
 
 ## Licence and support
 
